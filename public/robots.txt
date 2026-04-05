@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://fahryaditya.dev/sitemap.xml
+
+# Block nothing — this is a portfolio, fully public
